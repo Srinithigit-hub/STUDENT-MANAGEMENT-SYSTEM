@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>🎓 EduTrack</h2>
+    <a href="#dashboard">📊 Dashboard</a>
+    <a href="#students">👩‍🎓 Students</a>
+    <a href="#add">➕ Add Student</a>
+  </aside>
+
+  <main>
+    <!-- Dashboard stats -->
+    <section id="dashboard">
+      <h1>Student Management System</h1>
+      <p class="subtitle">Department of Information Technology</p>
+
+      <div class="stats">
+        <div class="stat-card blue">
+          <h3>120</h3>
+          <p>Total Students</p>
+        </div>
+        <div class="stat-card green">
+          <h3>92%</h3>
+          <p>Attendance</p>
+        </div>
+        <div class="stat-card orange">
+          <h3>8</h3>
+          <p>Subjects</p>
+        </div>
+        <div class="stat-card pink">
+          <h3>15</h3>
+          <p>Faculty</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Students table -->
+    <section id="students">
+      <h2>Student List</h2>
+      <div class="table-box">
+        <table>
+          <thead>
+            <tr>
+              <th>Roll No</th>
+              <th>Name</th>
+              <th>Year</th>
+              <th>Department</th>
+              <th>CGPA</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>IT001</td>
+              <td>Anitha R</td>
+              <td>II</td>
+              <td>IT</td>
+              <td>8.7</td>
+              <td><span class="badge active">Active</span></td>
+            </tr>
+            <tr>
+              <td>IT002</td>
+              <td>Karthik S</td>
+              <td>II</td>
+              <td>IT</td>
+              <td>7.9</td>
+              <td><span class="badge active">Active</span></td>
+            </tr>
+            <tr>
+              <td>IT003</td>
+              <td>Divya M</td>
+              <td>III</td>
+              <td>IT</td>
+              <td>9.1</td>
+              <td><span class="badge active">Active</span></td>
+            </tr>
+            <tr>
+              <td>IT004</td>
+              <td>Rahul K</td>
+              <td>III</td>
+              <td>IT</td>
+              <td>6.8</td>
+              <td><span class="badge leave">On Leave</span></td>
+            </tr>
+            <tr>
+              <td>IT005</td>
+              <td>Priya V</td>
+              <td>IV</td>
+              <td>IT</td>
+              <td>8.2</td>
+              <td><span class="badge active">Active</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Add student form -->
+    <section id="add">
+      <h2>Add New Student</h2>
+      <form>
+        <div class="row">
+          <input type="text" placeholder="Roll Number" required>
+          <input type="text" placeholder="Full Name" required>
+        </div>
+        <div class="row">
+          <select required>
+            <option value="">Select Year</option>
+            <option>I</option>
+            <option>II</option>
+            <option>III</option>
+            <option>IV</option>
+          </select>
+          <select required>
+            <option value="">Select Department</option>
+            <option>IT</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>EEE</option>
+          </select>
+        </div>
+        <div class="row">
+          <input type="email" placeholder="Email Address" required>
+          <input type="tel" placeholder="Phone Number" required>
+        </div>
+        <button type="submit">Add Student</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>Designed by Srinithi S P 💜</p>
+    </footer>
+  </main>
+
+</body>
+</html>
